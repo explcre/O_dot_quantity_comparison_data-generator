@@ -1,0 +1,1 @@
+Which box contains more dots? Count them and highlight the winner.
